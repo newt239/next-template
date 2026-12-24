@@ -30,7 +30,7 @@
     "@t3-oss/env-nextjs": "0.13.11",
     "better-auth": "1.7.30",
     "drizzle-orm": "0.45.4",
-    "next": "16.5.1",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-aria-components": "1.23.0",
     "react-dom": "19.3.1",
@@ -45,17 +45,17 @@
     "@playwright/test": "1.66.0",
     "@tailwindcss/postcss": "4.3.5",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "drizzle-kit": "0.31.11",
-    "knip": "6.55.0",
-    "lefthook": "2.3.2",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "knip": "6.56.2",
+    "lefthook": "2.3.3",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "oxlint-tsgolint": "7.0.2009",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "devEngines": {
     "runtime": {
